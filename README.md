@@ -19,7 +19,7 @@ O TaskFlow é um gerenciador de tarefas simples desenvolvido em Python, executad
 1. Clone este repositório:
 
    ```bash
-   git clone URL_DO_SEU_REPOSITORIO
+   git clone https://github.com/thaisferreira-moura/taskflow-python.git
    ```
 
 2. Acesse a pasta do projeto:
